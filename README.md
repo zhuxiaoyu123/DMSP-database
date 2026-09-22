@@ -58,7 +58,7 @@ If you use this database, please cite: Predicted shifts in bacterial and algal c
 | MMPA-CoA to MTA-CoA | dmdC | prokaryotic | K20035 |
 | MTA-CoA to MeSH | dmdD | prokaryotic | K20036 |
 | DMSO to DMS | torZ/dorA | prokaryotic | K07812 |
-| DMSO to DMS | dmsA | prokaryotic | K07306 |
+| DMSO to DMS | dmsABC | prokaryotic | K07306 (dmsA) |
 | DMS to DMSO | ddhABC | prokaryotic | K16964 (ddhA) |
 | DMS to DMSO | tmm | prokaryotic | K18277 |
 | DMS to DMSO | dsoABCDEF | prokaryotic | custom database (dsoB) |
