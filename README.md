@@ -80,7 +80,7 @@ AcuH is also known as AcuK.
 
 ### KEGG annotation
 
-You can choose whatever KEGG annotation program you want ([BlastKOALA](https://www.kegg.jp/blastkoala/)).
+You can choose whatever KEGG annotation program you want ([BlastKOALA](https://www.kegg.jp/blastkoala/), [GhostKOALA](https://www.kegg.jp/ghostkoala/), [KofamKOALA](https://www.genome.jp/tools/kofamkoala/), or [DeepKOALA](https://www.genome.jp/tools/deepkoala/)).
 
 ### Diamond blast
 
