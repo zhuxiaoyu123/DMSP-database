@@ -1,0 +1,18 @@
+Met to DMSP	BurB	prokaryotic	custom database
+Met to DMSP	DSYB	eukaryotic	custom database
+Met to DMSP	DsyG	prokaryotic	custom database
+Met to DMSP	TpMMT	eukaryotic	custom database
+DMSP transporter	DmpX	prokaryotic	custom database
+DMSP transporter	SAR11_1336	prokaryotic	custom database
+DMSP to DMS	Alma	eukaryotic	custom database
+DMSP to DMS	DddK	prokaryotic	custom database
+DMSP to DMS	DddU	prokaryotic	custom database
+DMSP to DMS	DddF	eukaryotic (Fungi)	custom database
+DMSP to MMPA	DmdA_like	prokaryotic	custom database
+MeSH to DMS	MddH	prokaryotic	custom database
+MeSH to DMS	MddM1	prokaryotic	custom database
+MeSH to DMS	MddM2	prokaryotic	custom database
+DMS to CH4	MtsD	prokaryotic	custom database
+DMS to CH4	MtsF	prokaryotic	custom database
+DMS to CH4	MtsH	prokaryotic	custom database
+DMS to DMSO	DsoABCDEF	prokaryotic	custom database (dsoB)

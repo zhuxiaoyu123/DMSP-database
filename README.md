@@ -1,26 +1,43 @@
-# Database of DMSP/DMS/MeSH metabolism-related genes
-Dimethylsulfoniopropionate (DMSP) is a major organosulfur compound in marine and coastal environments, playing central roles in microbial physiology, biogeochemical cycling and climate regulation through its degradation to the climate-active gases dimethyl sulfide (DMS) and methanethiol (MeSH). 
+# DMSP metabolism reference database
 
-## Citation
-If you use this database, please cite: Predicted shifts in bacterial and algal contributions to DMSP and DMS dynamics during a coastal spring–summer bloom, The ISME Journal, 2026;, wrag141, https://doi.org/10.1093/ismejo/wrag141
+Reference proteins and annotation resources for microbial metabolism of dimethylsulfoniopropionate (DMSP), dimethyl sulfide (DMS) and methanethiol (MeSH). The [gene catalogue](#gene-catalogue) and [pathway maps](#pathway-maps) connect each transformation to its target genes, taxonomic scope and annotation method.
 
-## Enzymes involved in DMSP, DMS and MeSH metabolism
-<img width="1052" height="716" alt="image" src="https://github.com/user-attachments/assets/9a410f77-1a9f-4744-a422-91285e71595f" />
+## Repository contents
 
-- In *Burkholderia thailandensis*, **BurB** is responsible for producing DMSP, which serves as a precursor for virulence-associated compounds.
+| Resource | Contents |
+| --- | --- |
+| Reference proteins | Protein FASTA files grouped by [DMSP synthesis](01.proteins/01.synthesis/), [degradation](01.proteins/02.degradation/), [transport](01.proteins/03.transport/) and [related metabolism](01.proteins/04.related-metabolism/) |
+| [Negative references](01.proteins/05.negative-references/) | Non-target proteins for interpreting similarity searches |
+| [DIAMOND references](02.annotation/01.diamond/) | Combined protein reference set for custom searches |
+| [KEGG Orthology list](02.annotation/02.kegg/KO_list.txt) | KO identifiers for annotation |
+| [Bacterial single-copy markers](03.single_copy_gene_hmm_profiles/) | Ten HMM profiles for abundance normalization |
 
-<br>
+## Search predicted proteins
 
-<img width="861" height="883.5" alt="image" src="https://github.com/user-attachments/assets/2af735ba-a180-4040-8122-c14c86b6c25e" />
+Run the following commands from the repository root with DIAMOND installed. Replace `nonredundant_genes.faa` with your predicted protein FASTA. This example builds an index from the reference sequences and reports the top hit with at least 40% identity and 70% coverage of both query and subject.
 
+```bash
+mkdir -p results
+diamond makedb --in 02.annotation/01.diamond/Diamond_reference_proteins.faa --db results/dmsp
+diamond blastp --db results/dmsp --query nonredundant_genes.faa \
+  --out results/dmsp_hits.tsv --outfmt 6 --max-target-seqs 1 \
+  --id 40 --query-cover 70 --subject-cover 70
+```
 
+Consult the [annotation methods](#choosing-an-annotation-method) for gene-specific methods and interpretation of DmdA-like hits.
 
-- **AcuH** is also known as **AcuK**.
+## Pathway maps
 
----
+![DMSP metabolism pathway map](https://github.com/user-attachments/assets/9a410f77-1a9f-4744-a422-91285e71595f)
 
+In *Burkholderia thailandensis*, BurB produces DMSP, a precursor of virulence-associated compounds.
 
-## Identification of DMSP/DMS/MeSH metabolism related genes
+![Related organosulfur transformations](https://github.com/user-attachments/assets/2af735ba-a180-4040-8122-c14c86b6c25e)
+
+AcuH is also known as AcuK.
+
+## Gene catalogue
+
 | Pathway | Key gene | Taxonomy | Annotation method |
 | :--- | :--- | :--- | :--- |
 | Met to MeSH | megL | prokaryotic | K01761 |
@@ -74,39 +91,23 @@ If you use this database, please cite: Predicted shifts in bacterial and algal c
 | DMS to CH4 | mtsF | prokaryotic | custom database |
 | DMS to CH4 | mtsH | prokaryotic | custom database |
 
-Genes assigned with KEGG Orthology (KO) categories (05.kegg_KO_list) are annotated by the online KEGG server [BlastKOALA](https://www.kegg.jp/blastkoala/)
- or the local tool [kofam_scan](https://github.com/takaram/kofam_scan). For these genes, we also provide reference protein sequences, which can be used for rapid homology searches in your own datasets. <br>
- > ⚠️ **Note:** BlastKOALA has a better performance on fragemented proteins, which are commonly found in metatranscriptomes.
+## Choosing an annotation method
 
+Use the [KO list](02.annotation/02.kegg/KO_list.txt) with [BlastKOALA](https://www.kegg.jp/blastkoala/) or [KofamScan](https://github.com/takaram/kofam_scan). The authors favour BlastKOALA for fragmented proteins in metatranscriptomes. Use [TCDB](https://www.tcdb.org/) for BCCT family transporters.
 
-BCCT family transporter genes are identified by [TCDB](https://www.tcdb.org/).<br>
-The remaining genes are identified by blasting against custom databases built with ratified sequences (06.custom_diamond_db). For DmdA_like, DddK, MddH, and TpMMT, a set of previously identified non-homologous was included as negative reference sequences in the BLASTP search to help distinguish true hits from closely related non-target genes.
+For entries marked “custom database”, use the [DIAMOND reference set](02.annotation/01.diamond/). The [negative references](01.proteins/05.negative-references/) help distinguish non-target hits when screening for DmdA-like proteins, DddK, MddH and TpMMT.
 
-```bash
-#diamond blastp (identity >= 40%; query coverage >= 70%; subject coverage >= 70%)
-diamond blastp \
-  --db Diamond_reference_proteins.dmnd \
-  --query nonredundant_genes.faa \
-  --out diamond.id40_cov70.out \
-  --outfmt 6 \
-  --max-target-seqs 1 \
-  --id 40 \ 
-  --subject-cover 70 \
-  --query-cover 70
-```
-> ⚠️ **Note:** DmdA was first identified in Ruegeria pomeroyi (https://www.science.org/doi/10.1126/science.1130657) and is assigned to K17486. More recently, functional dmdA_like genes have been reported in SAR92 (https://journals.asm.org/doi/10.1128/mbio.01467-23), as well as in Vibrio and Psychrobacter (https://journals.asm.org/doi/10.1128/aem.01806-21). The SAR92 dmdA_like sequences cannot be annotated by BlastKOALA, whereas the dmdA_like genes from Vibrio and Psychrobacter are assigned to K00605 (gcvT / AMT, glycine cleavage system T protein, aminomethyltransferase). Additionally, between the canonical DmdA clade and these newly reported dmdA-like sequences, the phylogenetic tree contains several previously described non-dmdA genes. These together indicate these newly reported dmdA_like sequences are substantially diverged from the canonical Ruegeria DmdA. Therefore, individual BLASTP screening are applied for these dmdA_like genes.
+### Interpreting DmdA-like hits
 
-<br>
-<img width="668" height="315" alt="image" src="https://github.com/user-attachments/assets/e4d331af-9835-4bea-bb85-43521d8e5535" />
+DmdA was first identified in Ruegeria pomeroyi (https://www.science.org/doi/10.1126/science.1130657) and is assigned to K17486. More recently, functional dmdA_like genes have been reported in SAR92 (https://journals.asm.org/doi/10.1128/mbio.01467-23), as well as in Vibrio and Psychrobacter (https://journals.asm.org/doi/10.1128/aem.01806-21). The SAR92 dmdA_like sequences cannot be annotated by BlastKOALA, whereas the dmdA_like genes from Vibrio and Psychrobacter are assigned to K00605 (gcvT / AMT, glycine cleavage system T protein, aminomethyltransferase). Additionally, between the canonical DmdA clade and these newly reported dmdA-like sequences, the phylogenetic tree contains several previously described non-dmdA genes. These together indicate these newly reported dmdA_like sequences are substantially diverged from the canonical Ruegeria DmdA. Therefore, the database uses a separate BLASTP screen for these DmdA-like proteins.
 
+![Phylogenetic context of DmdA-like proteins](https://github.com/user-attachments/assets/e4d331af-9835-4bea-bb85-43521d8e5535)
 
-## Gene relative abundance normalization
-When analysing metagenomic datasets, we typically normalize the abundance of prokaryotic DMSP-, DMS-, and MeSH-related genes against a set of 10 prokaryotic single-copy marker genes (08.hmm_profiles_of_10_bacterial_single_copy_genes) (https://www.nature.com/articles/s41467-019-08844-4). This normalization provides an estimate of the proportion of prokaryotic cells carrying a given gene within the community.
+## Metagenomic abundance
 
+Normalize prokaryotic target gene abundance against the ten bacterial single-copy markers to estimate the proportion of community cells carrying a target gene. See the [marker-based normalization reference](https://www.nature.com/articles/s41467-019-08844-4).
 
+## Citation
 
-
-
-
-
-
+1. [Predicted shifts in bacterial and algal contributions to DMSP and DMS dynamics during a coastal spring–summer bloom](https://doi.org/10.1093/ismejo/wrag141). *The ISME Journal* (2026), wrag141.
+2. [The microbial making and breaking of dimethylsulfoniopropionate and related compounds](https://www.nature.com/articles/s41564-026-02487-0). *Nature Microbiology* **11**, 2945–2962 (2026).
