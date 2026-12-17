@@ -35,7 +35,7 @@ AcuH is also known as AcuK.
 | Met to DMSP | DsyGD | prokaryotic | K28065 | KEGG |
 | Met to DMSP | MmtN | prokaryotic | K28064 | KEGG |
 | Met to DMSP | TpMMT | eukaryotic | - | Diamond |
-| DMSP transporter | DmpX | prokaryotic | - | Diamond |
+| DMSP transporter | DmpXWV (marker: DmpX) | prokaryotic | - | Diamond |
 | DMSP transporter | SAR11_1336 | prokaryotic | - | Diamond |
 | DMSP transporter | BCCT | prokaryotic | - | TCDB |
 | DMSP to DMS | Alma | eukaryotic | - | Diamond |
