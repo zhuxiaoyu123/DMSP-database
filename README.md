@@ -107,6 +107,10 @@ Use [TCDB](https://www.tcdb.org/) for BCCT family transporters. For this annotat
 
 Normalize prokaryotic target gene abundance against the [ten bacterial single-copy markers](03.single_copy_gene_hmm_profiles/) to estimate the proportion of community cells carrying a target gene. See the [marker-based normalization reference](https://www.nature.com/articles/s41467-019-08844-4).
 
+## DMSP lab
+
+Interested in DMSP research? Explore the [Jonathan Todd Research Group](https://www.jonathantoddresearchgroup.com/) or visit [Jonathan Todd’s profile at the Quadram Institute](https://quadram.ac.uk/jonathan-todd/).
+
 ## Citation
 
 1. [Predicted shifts in bacterial and algal contributions to DMSP and DMS dynamics during a coastal spring–summer bloom](https://doi.org/10.1093/ismejo/wrag141). *The ISME Journal* (2026), wrag141.
