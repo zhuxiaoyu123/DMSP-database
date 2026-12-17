@@ -111,6 +111,11 @@ Normalize prokaryotic target gene abundance against the [ten bacterial single-co
 
 Interested in DMSP research? Explore the [Jonathan Todd Research Group](https://www.jonathantoddresearchgroup.com/) or visit [Jonathan Todd’s profile at the Quadram Institute](https://quadram.ac.uk/jonathan-todd/).
 
+## Contact
+
+- <zhuxiaoyu096@gmail.com>
+- <Jonathan.todd@quadram.ac.uk>
+
 ## Citation
 
 1. [Predicted shifts in bacterial and algal contributions to DMSP and DMS dynamics during a coastal spring–summer bloom](https://doi.org/10.1093/ismejo/wrag141). *The ISME Journal* (2026), wrag141.
