@@ -18,8 +18,6 @@ Reference proteins and annotation resources for microbial metabolism of dimethyl
 
 In *Burkholderia thailandensis*, BurB produces DMSP, a precursor of virulence-associated compounds.
 
-AcuH is also known as AcuK.
-
 ## Gene catalogue
 
 | Pathway | Key enzyme | Taxonomy | KO ID | Annotation method |
@@ -48,7 +46,7 @@ AcuH is also known as AcuK.
 | DMSP to DMS | DddU | prokaryotic | - | Diamond |
 | Acrylate to Acryloyl-CoA | AcuN | prokaryotic | K28070 | KEGG |
 | Acrylate to Acryloyl-CoA | PrpE | prokaryotic | K01908 | KEGG |
-| Acryloyl-CoA to 3HP-CoA or MTA-CoA to MeSH | AcuH | prokaryotic | K28071 | KEGG |
+| Acryloyl-CoA to 3HP-CoA or MTA-CoA to MeSH | AcuH (also known as AcuK) | prokaryotic | K28071 | KEGG |
 | Acryloyl-CoA to Propionyl-CoA | AcuI | prokaryotic | K19745 | KEGG |
 | 3HP-CoA to MalSA | DddA | prokaryotic | K28060 | KEGG |
 | 3HP-CoA to MalSA | DddB | prokaryotic | K28061 | KEGG |
