@@ -14,7 +14,7 @@ Reference proteins and annotation resources for microbial metabolism of dimethyl
 
 ## Pathway maps
 
-[![Figure 1. DMSP metabolism pathway maps](figures/Fig1.png)](Fig1.pdf)
+[![Figure 1. DMSP metabolism pathway maps](figures/Fig1.svg)](Fig1.pdf)
 
 \* In *Burkholderia thailandensis*, BurB produces DMSP, a precursor of virulence-associated compounds.
 
