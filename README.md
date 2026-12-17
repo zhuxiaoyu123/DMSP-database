@@ -1,6 +1,6 @@
 # DMSP metabolism reference database
 
-Reference proteins and annotation resources for microbial metabolism of dimethylsulfoniopropionate (DMSP), dimethyl sulfide (DMS) and methanethiol (MeSH). The [gene catalogue](#gene-catalogue) and [pathway maps](#pathway-maps) connect each transformation to its target genes, taxonomic scope and annotation method.
+Reference proteins and annotation resources for microbial metabolism of dimethylsulfoniopropionate (DMSP), dimethyl sulfide (DMS) and methanethiol (MeSH).
 
 ## Repository contents
 
