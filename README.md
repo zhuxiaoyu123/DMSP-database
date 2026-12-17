@@ -80,7 +80,7 @@ AcuH is also known as AcuK.
 
 ### KEGG annotation
 
-Use the [KO list](02.annotation/02.kegg/KO_list.txt) with [BlastKOALA](https://www.kegg.jp/blastkoala/) or [KofamScan](https://github.com/takaram/kofam_scan). The authors favour BlastKOALA for fragmented proteins in metatranscriptomes.
+You can choose whatever KEGG annotation program you want ([BlastKOALA](https://www.kegg.jp/blastkoala/)).
 
 ### Diamond blast
 
