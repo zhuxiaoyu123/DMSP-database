@@ -14,11 +14,9 @@ Reference proteins and annotation resources for microbial metabolism of dimethyl
 
 ## Pathway maps
 
-![DMSP metabolism pathway map](https://github.com/user-attachments/assets/9a410f77-1a9f-4744-a422-91285e71595f)
+[![Figure 1. DMSP metabolism pathway maps](figures/Fig1.png)](Fig1.pdf)
 
 In *Burkholderia thailandensis*, BurB produces DMSP, a precursor of virulence-associated compounds.
-
-![Related organosulfur transformations](https://github.com/user-attachments/assets/2af735ba-a180-4040-8122-c14c86b6c25e)
 
 AcuH is also known as AcuK.
 
