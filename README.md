@@ -45,7 +45,7 @@ AcuH is also known as AcuK.
 | DMSP to DMS | dddL/Q | prokaryotic | K16953 |
 | DMSP to DMS | dddP | prokaryotic and eukaryotic | K28067 |
 | DMSP to DMS | dddW | prokaryotic and eukaryotic | K28068 |
-| DMSP to DMS | dddF | eukaryotic | custom database |
+| DMSP to DMS | dddF | eukaryotic (Fungi) | custom database |
 | DMSP to DMS | dddY | prokaryotic | K28069 |
 | DMSP to DMS | dddK | prokaryotic | custom database |
 | DMSP to DMS | dddU | prokaryotic | custom database |
