@@ -103,7 +103,7 @@ DmdA was first identified in Ruegeria pomeroyi (https://www.science.org/doi/10.1
 
 Use [TCDB](https://www.tcdb.org/) for BCCT family transporters. For this annotation, we assume that all BCCT family transporters import DMSP.
 
-## Normalization of relative abundance
+## Normalization of relative abundance (metagenomes)
 
 Normalize prokaryotic target gene abundance against the [ten bacterial single-copy markers](03.single_copy_gene_hmm_profiles/) to estimate the proportion of community cells carrying a target gene. See the [marker-based normalization reference](https://www.nature.com/articles/s41467-019-08844-4).
 
