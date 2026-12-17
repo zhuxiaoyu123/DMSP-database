@@ -111,3 +111,10 @@ Normalize prokaryotic target gene abundance against the [ten bacterial single-co
 
 1. [Predicted shifts in bacterial and algal contributions to DMSP and DMS dynamics during a coastal spring–summer bloom](https://doi.org/10.1093/ismejo/wrag141). *The ISME Journal* (2026), wrag141.
 2. [The microbial making and breaking of dimethylsulfoniopropionate and related compounds](https://www.nature.com/articles/s41564-026-02487-0). *Nature Microbiology* **11**, 2945–2962 (2026).
+
+## Change log
+
+### 2026-12-17
+
+- Reorganized the database into directories for reference proteins, annotation resources and single-copy marker profiles.
+- Added [DddF reference sequences](01.proteins/02.degradation/DddF.faa) to the DMSP degradation dataset.
