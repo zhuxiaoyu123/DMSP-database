@@ -12,7 +12,7 @@ Reference proteins and annotation resources for microbial metabolism of dimethyl
 | [KEGG Orthology list](02.annotation/02.kegg/KO_list.txt) | KO identifiers for annotation |
 | [Bacterial single-copy markers](03.single_copy_gene_hmm_profiles/) | Ten HMM profiles for abundance normalization |
 
-## Pathway maps
+## Pathway overview
 
 <img width="1008" height="685" alt="image" src="https://github.com/user-attachments/assets/b709556f-5670-45f0-bb50-0db41a1ec324" />
 
