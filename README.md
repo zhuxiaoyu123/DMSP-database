@@ -105,7 +105,7 @@ Use [TCDB](https://www.tcdb.org/) for BCCT family transporters. For this annotat
 
 ## Metagenomic abundance
 
-Normalize prokaryotic target gene abundance against the ten bacterial single-copy markers to estimate the proportion of community cells carrying a target gene. See the [marker-based normalization reference](https://www.nature.com/articles/s41467-019-08844-4).
+Normalize prokaryotic target gene abundance against the [ten bacterial single-copy markers](03.single_copy_gene_hmm_profiles/) to estimate the proportion of community cells carrying a target gene. See the [marker-based normalization reference](https://www.nature.com/articles/s41467-019-08844-4).
 
 ## Citation
 
