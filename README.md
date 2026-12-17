@@ -104,7 +104,7 @@ DmdA was first identified in Ruegeria pomeroyi (https://www.science.org/doi/10.1
 
 ### TCDB annotation
 
-Use [TCDB](https://www.tcdb.org/) for BCCT family transporters.
+Use [TCDB](https://www.tcdb.org/) for BCCT family transporters. For this annotation, we assume that all BCCT family transporters import DMSP.
 
 ## Metagenomic abundance
 
