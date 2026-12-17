@@ -35,7 +35,6 @@ AcuH is also known as AcuK.
 | Met to DMSP | DsyGD | prokaryotic | K28065 |
 | Met to DMSP | MmtN | prokaryotic | K28064 |
 | Met to DMSP | TpMMT | eukaryotic | custom database |
-| Met to DMSP | MMT | eukaryotic (plant) | custom database |
 | DMSP transporter | DmpX | prokaryotic | custom database |
 | DMSP transporter | SAR11_1336 | prokaryotic | custom database |
 | DMSP transporter | BCCT | prokaryotic | TCDB database |
