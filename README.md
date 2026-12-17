@@ -24,67 +24,67 @@ AcuH is also known as AcuK.
 
 ## Gene catalogue
 
-| Pathway | Key enzyme | Taxonomy | Annotation method |
-| :--- | :--- | :--- | :--- |
-| Met to MeSH | MegL | prokaryotic | K01761 |
-| Met to DMSP | BurB | prokaryotic | custom database |
-| Met to DMSP | DsyB | prokaryotic | K24666 |
-| Met to DMSP | DSYB | eukaryotic | custom database |
-| Met to DMSP | DSYE | eukaryotic | K28066 |
-| Met to DMSP | DsyG | prokaryotic | custom database |
-| Met to DMSP | DsyGD | prokaryotic | K28065 |
-| Met to DMSP | MmtN | prokaryotic | K28064 |
-| Met to DMSP | TpMMT | eukaryotic | custom database |
-| DMSP transporter | DmpX | prokaryotic | custom database |
-| DMSP transporter | SAR11_1336 | prokaryotic | custom database |
-| DMSP transporter | BCCT | prokaryotic | TCDB database |
-| DMSP to DMS | Alma | eukaryotic | custom database |
-| DMSP to DMS | DddD | prokaryotic | K28073 |
-| DMSP to DMS | DddX | prokaryotic | K28072 |
-| DMSP to DMS | DddL/Q | prokaryotic | K16953 |
-| DMSP to DMS | DddP | prokaryotic and eukaryotic | K28067 |
-| DMSP to DMS | DddW | prokaryotic and eukaryotic | K28068 |
-| DMSP to DMS | DddF | eukaryotic | custom database |
-| DMSP to DMS | DddY | prokaryotic | K28069 |
-| DMSP to DMS | DddK | prokaryotic | custom database |
-| DMSP to DMS | DddU | prokaryotic | custom database |
-| Acrylate to Acryloyl-CoA | AcuN | prokaryotic | K28070 |
-| Acrylate to Acryloyl-CoA | PrpE | prokaryotic | K01908 |
-| Acryloyl-CoA to 3HP-CoA or MTA-CoA to MeSH | AcuH | prokaryotic | K28071 |
-| Acryloyl-CoA to Propionyl-CoA | AcuI | prokaryotic | K19745 |
-| 3HP-CoA to MalSA | DddA | prokaryotic | K28060 |
-| 3HP-CoA to MalSA | DddB | prokaryotic | K28061 |
-| MalSA to acetyl-CoA | DddC | prokaryotic | K00140 |
-| DMSP to MMPA | DmdA | prokaryotic | K17486 |
-| DMSP to MMPA | DmdA_like | prokaryotic | custom database |
-| MMPA to MMPA-CoA | DmdB | prokaryotic | K20034 |
-| MMPA-CoA to MTA-CoA | DmdC | prokaryotic | K20035 |
-| MTA-CoA to MeSH | DmdD | prokaryotic | K20036 |
-| DMSO to DMS | TorZ/DorA | prokaryotic | K07812 |
-| DMSO to DMS | DmsABC | prokaryotic | K07306 (DmsA) |
-| DMS to DMSO | DdhABC | prokaryotic | K16964 (DdhA) |
-| DMS to DMSO | Tmm | prokaryotic | K18277 |
-| DMS to DMSO | DsoABCDEF | prokaryotic | custom database (DsoB) |
-| DMS to MeSH | DmoAB | prokaryotic | K16967 (DmoA) |
-| MeSH to S | MtoX | prokaryotic | K17285 |
-| MeSH to DMS | MddA | prokaryotic and eukaryotic | K21310 |
-| MeSH to DMS | MddH | prokaryotic | custom database |
-| MeSH to DMS | MddM1 | prokaryotic | custom database |
-| MeSH to DMS | MddM2 | prokaryotic | custom database |
-| DMS to CH4 | MtsAB | prokaryotic | K16954 (MtsA) |
-| DMS to CH4 | MtsD | prokaryotic | custom database |
-| DMS to CH4 | MtsF | prokaryotic | custom database |
-| DMS to CH4 | MtsH | prokaryotic | custom database |
+| Pathway | Key enzyme | Taxonomy | KO ID | Annotation method |
+| :--- | :--- | :--- | :--- | :--- |
+| Met to MeSH | MegL | prokaryotic | K01761 | KEGG |
+| Met to DMSP | BurB | prokaryotic | - | Diamond |
+| Met to DMSP | DsyB | prokaryotic | K24666 | KEGG |
+| Met to DMSP | DSYB | eukaryotic | - | Diamond |
+| Met to DMSP | DSYE | eukaryotic | K28066 | KEGG |
+| Met to DMSP | DsyG | prokaryotic | - | Diamond |
+| Met to DMSP | DsyGD | prokaryotic | K28065 | KEGG |
+| Met to DMSP | MmtN | prokaryotic | K28064 | KEGG |
+| Met to DMSP | TpMMT | eukaryotic | - | Diamond |
+| DMSP transporter | DmpX | prokaryotic | - | Diamond |
+| DMSP transporter | SAR11_1336 | prokaryotic | - | Diamond |
+| DMSP transporter | BCCT | prokaryotic | - | TCDB |
+| DMSP to DMS | Alma | eukaryotic | - | Diamond |
+| DMSP to DMS | DddD | prokaryotic | K28073 | KEGG |
+| DMSP to DMS | DddX | prokaryotic | K28072 | KEGG |
+| DMSP to DMS | DddL/Q | prokaryotic | K16953 | KEGG |
+| DMSP to DMS | DddP | prokaryotic and eukaryotic | K28067 | KEGG |
+| DMSP to DMS | DddW | prokaryotic and eukaryotic | K28068 | KEGG |
+| DMSP to DMS | DddF | eukaryotic | - | Diamond |
+| DMSP to DMS | DddY | prokaryotic | K28069 | KEGG |
+| DMSP to DMS | DddK | prokaryotic | - | Diamond |
+| DMSP to DMS | DddU | prokaryotic | - | Diamond |
+| Acrylate to Acryloyl-CoA | AcuN | prokaryotic | K28070 | KEGG |
+| Acrylate to Acryloyl-CoA | PrpE | prokaryotic | K01908 | KEGG |
+| Acryloyl-CoA to 3HP-CoA or MTA-CoA to MeSH | AcuH | prokaryotic | K28071 | KEGG |
+| Acryloyl-CoA to Propionyl-CoA | AcuI | prokaryotic | K19745 | KEGG |
+| 3HP-CoA to MalSA | DddA | prokaryotic | K28060 | KEGG |
+| 3HP-CoA to MalSA | DddB | prokaryotic | K28061 | KEGG |
+| MalSA to acetyl-CoA | DddC | prokaryotic | K00140 | KEGG |
+| DMSP to MMPA | DmdA | prokaryotic | K17486 | KEGG |
+| DMSP to MMPA | DmdA_like | prokaryotic | - | Diamond |
+| MMPA to MMPA-CoA | DmdB | prokaryotic | K20034 | KEGG |
+| MMPA-CoA to MTA-CoA | DmdC | prokaryotic | K20035 | KEGG |
+| MTA-CoA to MeSH | DmdD | prokaryotic | K20036 | KEGG |
+| DMSO to DMS | TorZ/DorA | prokaryotic | K07812 | KEGG |
+| DMSO to DMS | DmsABC (marker: DmsA) | prokaryotic | K07306 | KEGG |
+| DMS to DMSO | DdhABC (marker: DdhA) | prokaryotic | K16964 | KEGG |
+| DMS to DMSO | Tmm | prokaryotic | K18277 | KEGG |
+| DMS to DMSO | DsoABCDEF (marker: DsoB) | prokaryotic | - | Diamond |
+| DMS to MeSH | DmoAB (marker: DmoA) | prokaryotic | K16967 | KEGG |
+| MeSH to S | MtoX | prokaryotic | K17285 | KEGG |
+| MeSH to DMS | MddA | prokaryotic and eukaryotic | K21310 | KEGG |
+| MeSH to DMS | MddH | prokaryotic | - | Diamond |
+| MeSH to DMS | MddM1 | prokaryotic | - | Diamond |
+| MeSH to DMS | MddM2 | prokaryotic | - | Diamond |
+| DMS to CH4 | MtsAB (marker: MtsA) | prokaryotic | K16954 | KEGG |
+| DMS to CH4 | MtsD | prokaryotic | - | Diamond |
+| DMS to CH4 | MtsF | prokaryotic | - | Diamond |
+| DMS to CH4 | MtsH | prokaryotic | - | Diamond |
 
 ## Choosing an annotation method
 
-### KEGG Orthology
+### KEGG annotation
 
 Use the [KO list](02.annotation/02.kegg/KO_list.txt) with [BlastKOALA](https://www.kegg.jp/blastkoala/) or [KofamScan](https://github.com/takaram/kofam_scan). The authors favour BlastKOALA for fragmented proteins in metatranscriptomes.
 
-### DIAMOND search of predicted proteins
+### Diamond blast
 
-For entries marked “custom database”, use the [DIAMOND reference set](02.annotation/01.diamond/). The [negative references](01.proteins/05.negative-references/) help distinguish non-target hits when screening for DmdA-like proteins, DddK, MddH and TpMMT.
+For entries marked “Diamond”, use the [DIAMOND reference set](02.annotation/01.diamond/). The [negative references](01.proteins/05.negative-references/) help distinguish non-target hits when screening for DmdA-like proteins, DddK, MddH and TpMMT.
 
 Run the following commands from the repository root with DIAMOND installed. Replace `nonredundant_genes.faa` with your predicted protein FASTA. This example builds an index from the reference sequences and reports the top hit with at least 40% identity and 70% coverage of both query and subject.
 
@@ -102,7 +102,7 @@ DmdA was first identified in Ruegeria pomeroyi (https://www.science.org/doi/10.1
 
 ![Phylogenetic context of DmdA-like proteins](https://github.com/user-attachments/assets/e4d331af-9835-4bea-bb85-43521d8e5535)
 
-### BCCT transporter annotation
+### TCDB annotation
 
 Use [TCDB](https://www.tcdb.org/) for BCCT family transporters.
 
