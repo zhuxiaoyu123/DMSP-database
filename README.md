@@ -2,7 +2,7 @@
 
 Reference proteins and annotation resources for microbial metabolism of dimethylsulfoniopropionate (DMSP), dimethyl sulfide (DMS) and methanethiol (MeSH).
 
-## Repository contents
+## Contents
 
 | Resource | Contents |
 | --- | --- |
@@ -19,7 +19,7 @@ Reference proteins and annotation resources for microbial metabolism of dimethyl
 
 \* In *Burkholderia thailandensis*, BurB produces DMSP, a precursor of virulence-associated compounds.
 
-## Gene catalogue
+## Enzyme catalogue
 
 | Pathway | Key enzyme | Taxonomy | KO ID | Annotation method |
 | :--- | :--- | :--- | :--- | :--- |
@@ -103,7 +103,7 @@ DmdA was first identified in Ruegeria pomeroyi (https://www.science.org/doi/10.1
 
 Use [TCDB](https://www.tcdb.org/) for BCCT family transporters. For this annotation, we assume that all BCCT family transporters import DMSP.
 
-## Metagenomic abundance
+## Normalization of relative abundance
 
 Normalize prokaryotic target gene abundance against the [ten bacterial single-copy markers](03.single_copy_gene_hmm_profiles/) to estimate the proportion of community cells carrying a target gene. See the [marker-based normalization reference](https://www.nature.com/articles/s41467-019-08844-4).
 
