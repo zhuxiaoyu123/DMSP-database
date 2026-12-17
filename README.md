@@ -24,58 +24,58 @@ AcuH is also known as AcuK.
 
 ## Gene catalogue
 
-| Pathway | Key gene | Taxonomy | Annotation method |
+| Pathway | Key enzyme | Taxonomy | Annotation method |
 | :--- | :--- | :--- | :--- |
-| Met to MeSH | megL | prokaryotic | K01761 |
-| Met to DMSP | burB | prokaryotic | custom database |
-| Met to DMSP | dsyB | prokaryotic | K24666 |
+| Met to MeSH | MegL | prokaryotic | K01761 |
+| Met to DMSP | BurB | prokaryotic | custom database |
+| Met to DMSP | DsyB | prokaryotic | K24666 |
 | Met to DMSP | DSYB | eukaryotic | custom database |
 | Met to DMSP | DSYE | eukaryotic | K28066 |
-| Met to DMSP | dsyG | prokaryotic | custom database |
-| Met to DMSP | dsyGD | prokaryotic | K28065 |
-| Met to DMSP | mmtN | prokaryotic | K28064 |
+| Met to DMSP | DsyG | prokaryotic | custom database |
+| Met to DMSP | DsyGD | prokaryotic | K28065 |
+| Met to DMSP | MmtN | prokaryotic | K28064 |
 | Met to DMSP | TpMMT | eukaryotic | custom database |
 | Met to DMSP | MMT | eukaryotic (plant) | custom database |
-| DMSP transporter | dmpX | prokaryotic | custom database |
+| DMSP transporter | DmpX | prokaryotic | custom database |
 | DMSP transporter | SAR11_1336 | prokaryotic | custom database |
 | DMSP transporter | BCCT | prokaryotic | TCDB database |
 | DMSP to DMS | Alma | eukaryotic | custom database |
-| DMSP to DMS | dddD | prokaryotic | K28073 |
-| DMSP to DMS | dddX | prokaryotic | K28072 |
-| DMSP to DMS | dddL/Q | prokaryotic | K16953 |
-| DMSP to DMS | dddP | prokaryotic and eukaryotic | K28067 |
-| DMSP to DMS | dddW | prokaryotic and eukaryotic | K28068 |
-| DMSP to DMS | dddF | eukaryotic (Fungi) | custom database |
-| DMSP to DMS | dddY | prokaryotic | K28069 |
-| DMSP to DMS | dddK | prokaryotic | custom database |
-| DMSP to DMS | dddU | prokaryotic | custom database |
-| Acrylate to Acryloyl-CoA | acuN | prokaryotic | K28070 |
-| Acrylate to Acryloyl-CoA | prpE | prokaryotic | K01908 |
-| Acryloyl-CoA to 3HP-CoA or MTA-CoA to MeSH | acuH | prokaryotic | K28071 |
-| Acryloyl-CoA to Propionyl-CoA | acuI | prokaryotic | K19745 |
-| 3HP-CoA to MalSA | dddA | prokaryotic | K28060 |
-| 3HP-CoA to MalSA | dddB | prokaryotic | K28061 |
-| MalSA to acetyl-CoA | dddC | prokaryotic | K00140 |
-| DMSP to MMPA | dmdA | prokaryotic | K17486 |
-| DMSP to MMPA | dmdA_like | prokaryotic | custom database |
-| MMPA to MMPA-CoA | dmdB | prokaryotic | K20034 |
-| MMPA-CoA to MTA-CoA | dmdC | prokaryotic | K20035 |
-| MTA-CoA to MeSH | dmdD | prokaryotic | K20036 |
-| DMSO to DMS | torZ/dorA | prokaryotic | K07812 |
-| DMSO to DMS | dmsABC | prokaryotic | K07306 (dmsA) |
-| DMS to DMSO | ddhABC | prokaryotic | K16964 (ddhA) |
-| DMS to DMSO | tmm | prokaryotic | K18277 |
-| DMS to DMSO | dsoABCDEF | prokaryotic | custom database (dsoB) |
-| DMS to MeSH | dmoAB | prokaryotic | K16967 (dmoA) |
-| MeSH to S | mtoX | prokaryotic | K17285 |
-| MeSH to DMS | mddA | prokaryotic and eukaryotic | K21310 |
-| MeSH to DMS | mddH | prokaryotic | custom database |
-| MeSH to DMS | mddM1 | prokaryotic | custom database |
-| MeSH to DMS | mddM2 | prokaryotic | custom database |
-| DMS to CH4 | mtsAB | prokaryotic | K16954 (mtsA) |
-| DMS to CH4 | mtsD | prokaryotic | custom database |
-| DMS to CH4 | mtsF | prokaryotic | custom database |
-| DMS to CH4 | mtsH | prokaryotic | custom database |
+| DMSP to DMS | DddD | prokaryotic | K28073 |
+| DMSP to DMS | DddX | prokaryotic | K28072 |
+| DMSP to DMS | DddL/Q | prokaryotic | K16953 |
+| DMSP to DMS | DddP | prokaryotic and eukaryotic | K28067 |
+| DMSP to DMS | DddW | prokaryotic and eukaryotic | K28068 |
+| DMSP to DMS | DddF | eukaryotic (Fungi) | custom database |
+| DMSP to DMS | DddY | prokaryotic | K28069 |
+| DMSP to DMS | DddK | prokaryotic | custom database |
+| DMSP to DMS | DddU | prokaryotic | custom database |
+| Acrylate to Acryloyl-CoA | AcuN | prokaryotic | K28070 |
+| Acrylate to Acryloyl-CoA | PrpE | prokaryotic | K01908 |
+| Acryloyl-CoA to 3HP-CoA or MTA-CoA to MeSH | AcuH | prokaryotic | K28071 |
+| Acryloyl-CoA to Propionyl-CoA | AcuI | prokaryotic | K19745 |
+| 3HP-CoA to MalSA | DddA | prokaryotic | K28060 |
+| 3HP-CoA to MalSA | DddB | prokaryotic | K28061 |
+| MalSA to acetyl-CoA | DddC | prokaryotic | K00140 |
+| DMSP to MMPA | DmdA | prokaryotic | K17486 |
+| DMSP to MMPA | DmdA_like | prokaryotic | custom database |
+| MMPA to MMPA-CoA | DmdB | prokaryotic | K20034 |
+| MMPA-CoA to MTA-CoA | DmdC | prokaryotic | K20035 |
+| MTA-CoA to MeSH | DmdD | prokaryotic | K20036 |
+| DMSO to DMS | TorZ/DorA | prokaryotic | K07812 |
+| DMSO to DMS | DmsABC | prokaryotic | K07306 (DmsA) |
+| DMS to DMSO | DdhABC | prokaryotic | K16964 (DdhA) |
+| DMS to DMSO | Tmm | prokaryotic | K18277 |
+| DMS to DMSO | DsoABCDEF | prokaryotic | custom database (DsoB) |
+| DMS to MeSH | DmoAB | prokaryotic | K16967 (DmoA) |
+| MeSH to S | MtoX | prokaryotic | K17285 |
+| MeSH to DMS | MddA | prokaryotic and eukaryotic | K21310 |
+| MeSH to DMS | MddH | prokaryotic | custom database |
+| MeSH to DMS | MddM1 | prokaryotic | custom database |
+| MeSH to DMS | MddM2 | prokaryotic | custom database |
+| DMS to CH4 | MtsAB | prokaryotic | K16954 (MtsA) |
+| DMS to CH4 | MtsD | prokaryotic | custom database |
+| DMS to CH4 | MtsF | prokaryotic | custom database |
+| DMS to CH4 | MtsH | prokaryotic | custom database |
 
 ## Choosing an annotation method
 
