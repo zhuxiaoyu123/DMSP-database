@@ -76,7 +76,7 @@ AcuH is also known as AcuK.
 | DMS to CH4 | MtsF | prokaryotic | - | Diamond |
 | DMS to CH4 | MtsH | prokaryotic | - | Diamond |
 
-## Choosing an annotation method
+## Annotation method
 
 ### KEGG annotation
 
