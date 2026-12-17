@@ -12,20 +12,6 @@ Reference proteins and annotation resources for microbial metabolism of dimethyl
 | [KEGG Orthology list](02.annotation/02.kegg/KO_list.txt) | KO identifiers for annotation |
 | [Bacterial single-copy markers](03.single_copy_gene_hmm_profiles/) | Ten HMM profiles for abundance normalization |
 
-## Search predicted proteins
-
-Run the following commands from the repository root with DIAMOND installed. Replace `nonredundant_genes.faa` with your predicted protein FASTA. This example builds an index from the reference sequences and reports the top hit with at least 40% identity and 70% coverage of both query and subject.
-
-```bash
-mkdir -p results
-diamond makedb --in 02.annotation/01.diamond/Diamond_reference_proteins.faa --db results/dmsp
-diamond blastp --db results/dmsp --query nonredundant_genes.faa \
-  --out results/dmsp_hits.tsv --outfmt 6 --max-target-seqs 1 \
-  --id 40 --query-cover 70 --subject-cover 70
-```
-
-Consult the [annotation methods](#choosing-an-annotation-method) for gene-specific methods and interpretation of DmdA-like hits.
-
 ## Pathway maps
 
 ![DMSP metabolism pathway map](https://github.com/user-attachments/assets/9a410f77-1a9f-4744-a422-91285e71595f)
@@ -93,15 +79,33 @@ AcuH is also known as AcuK.
 
 ## Choosing an annotation method
 
-Use the [KO list](02.annotation/02.kegg/KO_list.txt) with [BlastKOALA](https://www.kegg.jp/blastkoala/) or [KofamScan](https://github.com/takaram/kofam_scan). The authors favour BlastKOALA for fragmented proteins in metatranscriptomes. Use [TCDB](https://www.tcdb.org/) for BCCT family transporters.
+### KEGG Orthology
+
+Use the [KO list](02.annotation/02.kegg/KO_list.txt) with [BlastKOALA](https://www.kegg.jp/blastkoala/) or [KofamScan](https://github.com/takaram/kofam_scan). The authors favour BlastKOALA for fragmented proteins in metatranscriptomes.
+
+### DIAMOND search of predicted proteins
 
 For entries marked “custom database”, use the [DIAMOND reference set](02.annotation/01.diamond/). The [negative references](01.proteins/05.negative-references/) help distinguish non-target hits when screening for DmdA-like proteins, DddK, MddH and TpMMT.
 
-### Interpreting DmdA-like hits
+Run the following commands from the repository root with DIAMOND installed. Replace `nonredundant_genes.faa` with your predicted protein FASTA. This example builds an index from the reference sequences and reports the top hit with at least 40% identity and 70% coverage of both query and subject.
+
+```bash
+mkdir -p results
+diamond makedb --in 02.annotation/01.diamond/Diamond_reference_proteins.faa --db results/dmsp
+diamond blastp --db results/dmsp --query nonredundant_genes.faa \
+  --out results/dmsp_hits.tsv --outfmt 6 --max-target-seqs 1 \
+  --id 40 --query-cover 70 --subject-cover 70
+```
+
+#### Interpreting DmdA-like hits
 
 DmdA was first identified in Ruegeria pomeroyi (https://www.science.org/doi/10.1126/science.1130657) and is assigned to K17486. More recently, functional dmdA_like genes have been reported in SAR92 (https://journals.asm.org/doi/10.1128/mbio.01467-23), as well as in Vibrio and Psychrobacter (https://journals.asm.org/doi/10.1128/aem.01806-21). The SAR92 dmdA_like sequences cannot be annotated by BlastKOALA, whereas the dmdA_like genes from Vibrio and Psychrobacter are assigned to K00605 (gcvT / AMT, glycine cleavage system T protein, aminomethyltransferase). Additionally, between the canonical DmdA clade and these newly reported dmdA-like sequences, the phylogenetic tree contains several previously described non-dmdA genes. These together indicate these newly reported dmdA_like sequences are substantially diverged from the canonical Ruegeria DmdA. Therefore, the database uses a separate BLASTP screen for these DmdA-like proteins.
 
 ![Phylogenetic context of DmdA-like proteins](https://github.com/user-attachments/assets/e4d331af-9835-4bea-bb85-43521d8e5535)
+
+### BCCT transporter annotation
+
+Use [TCDB](https://www.tcdb.org/) for BCCT family transporters.
 
 ## Metagenomic abundance
 
