@@ -16,7 +16,7 @@ Reference proteins and annotation resources for microbial metabolism of dimethyl
 
 [![Figure 1. DMSP metabolism pathway maps](figures/Fig1.png)](Fig1.pdf)
 
-In *Burkholderia thailandensis*, BurB produces DMSP, a precursor of virulence-associated compounds.
+\* In *Burkholderia thailandensis*, BurB produces DMSP, a precursor of virulence-associated compounds.
 
 ## Gene catalogue
 
