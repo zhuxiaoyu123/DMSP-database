@@ -9,7 +9,7 @@ Reference proteins and annotation resources for microbial metabolism of dimethyl
 | Reference proteins | Protein FASTA files grouped by [DMSP synthesis](01.proteins/01.synthesis/), [degradation](01.proteins/02.degradation/), [transport](01.proteins/03.transport/) and [related metabolism](01.proteins/04.related-metabolism/) |
 | [Negative references](01.proteins/05.negative-references/) | Non-target proteins for interpreting similarity searches |
 | [DIAMOND references](02.annotation/01.diamond/) | Combined protein reference set for custom searches |
-| [KEGG Orthology list](02.annotation/02.kegg/KO_list.txt) | KO identifiers for annotation |
+| [KEGG Orthology list](02.annotation/02.kegg/KEGG.txt) | KO identifiers for annotation |
 | [Bacterial single-copy markers](03.single_copy_gene_hmm_profiles/) | Ten HMM profiles for abundance normalization |
 
 ## Pathway overview

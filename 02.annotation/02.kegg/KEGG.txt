@@ -1,0 +1,31 @@
+Pathway	Key enzyme	Taxonomy	KO ID	Annotation method
+Met to MeSH	MegL	prokaryotic	K01761	KEGG
+Met to DMSP	DsyB	prokaryotic	K24666	KEGG
+Met to DMSP	DSYE	eukaryotic	K28066	KEGG
+Met to DMSP	DsyGD	prokaryotic	K28065	KEGG
+Met to DMSP	MmtN	prokaryotic	K28064	KEGG
+DMSP to DMS	DddD	prokaryotic	K28073	KEGG
+DMSP to DMS	DddX	prokaryotic	K28072	KEGG
+DMSP to DMS	DddL/Q	prokaryotic	K16953	KEGG
+DMSP to DMS	DddP	prokaryotic and eukaryotic	K28067	KEGG
+DMSP to DMS	DddW	prokaryotic and eukaryotic	K28068	KEGG
+DMSP to DMS	DddY	prokaryotic	K28069	KEGG
+Acrylate to Acryloyl-CoA	AcuN	prokaryotic	K28070	KEGG
+Acrylate to Acryloyl-CoA	PrpE	prokaryotic	K01908	KEGG
+Acryloyl-CoA to 3HP-CoA or MTA-CoA to MeSH	AcuH (also known as AcuK)	prokaryotic	K28071	KEGG
+Acryloyl-CoA to Propionyl-CoA	AcuI	prokaryotic	K19745	KEGG
+3HP-CoA to MalSA	DddA	prokaryotic	K28060	KEGG
+3HP-CoA to MalSA	DddB	prokaryotic	K28061	KEGG
+MalSA to acetyl-CoA	DddC	prokaryotic	K00140	KEGG
+DMSP to MMPA	DmdA	prokaryotic	K17486	KEGG
+MMPA to MMPA-CoA	DmdB	prokaryotic	K20034	KEGG
+MMPA-CoA to MTA-CoA	DmdC	prokaryotic	K20035	KEGG
+MTA-CoA to MeSH	DmdD	prokaryotic	K20036	KEGG
+DMSO to DMS	TorZ/DorA	prokaryotic	K07812	KEGG
+DMSO to DMS	DmsABC (marker: DmsA)	prokaryotic	K07306	KEGG
+DMS to DMSO	DdhABC (marker: DdhA)	prokaryotic	K16964	KEGG
+DMS to DMSO	Tmm	prokaryotic	K18277	KEGG
+DMS to MeSH	DmoAB (marker: DmoA)	prokaryotic	K16967	KEGG
+MeSH to S	MtoX	prokaryotic	K17285	KEGG
+MeSH to DMS	MddA	prokaryotic and eukaryotic	K21310	KEGG
+DMS to CH4	MtsAB (marker: MtsA)	prokaryotic	K16954	KEGG

@@ -1,0 +1,19 @@
+Pathway	Key enzyme	Taxonomy	KO ID	Annotation method
+Met to DMSP	BurB	prokaryotic	-	Diamond
+Met to DMSP	DSYB	eukaryotic	-	Diamond
+Met to DMSP	DsyG	prokaryotic	-	Diamond
+Met to DMSP	TpMMT	eukaryotic	-	Diamond
+DMSP transporter	DmpXWV (marker: DmpX)	prokaryotic	-	Diamond
+DMSP transporter	SAR11_1336	prokaryotic	-	Diamond
+DMSP to DMS	Alma	eukaryotic	-	Diamond
+DMSP to DMS	DddF	eukaryotic	-	Diamond
+DMSP to DMS	DddK	prokaryotic	-	Diamond
+DMSP to DMS	DddU	prokaryotic	-	Diamond
+DMSP to MMPA	DmdA_like	prokaryotic	-	Diamond
+DMS to DMSO	DsoABCDEF (marker: DsoB)	prokaryotic	-	Diamond
+MeSH to DMS	MddH	prokaryotic	-	Diamond
+MeSH to DMS	MddM1	prokaryotic	-	Diamond
+MeSH to DMS	MddM2	prokaryotic	-	Diamond
+DMS to CH4	MtsD	prokaryotic	-	Diamond
+DMS to CH4	MtsF	prokaryotic	-	Diamond
+DMS to CH4	MtsH	prokaryotic	-	Diamond
