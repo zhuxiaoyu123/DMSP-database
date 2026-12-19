@@ -77,7 +77,7 @@ Reference proteins and annotation resources for microbial metabolism of dimethyl
 
 ### KEGG annotation
 
-You can choose whatever KEGG annotation program you want ([BlastKOALA](https://www.kegg.jp/blastkoala/), [GhostKOALA](https://www.kegg.jp/ghostkoala/), [KofamKOALA](https://www.genome.jp/tools/kofamkoala/), or [DeepKOALA](https://www.genome.jp/tools/deepkoala/)).
+For entries marked with “KEGG”, you can use a KEGG annotation program such as [BlastKOALA](https://www.kegg.jp/blastkoala/), [GhostKOALA](https://www.kegg.jp/ghostkoala/), [KofamKOALA](https://www.genome.jp/tools/kofamkoala/), or [DeepKOALA](https://www.genome.jp/tools/deepkoala/).
 
 ### Diamond blast
 
