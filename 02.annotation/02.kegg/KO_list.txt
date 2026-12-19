@@ -5,7 +5,7 @@ DMSO to DMS	dmsA	prokaryotic	K07306
 DMSO to DMS	torZ/dorA	prokaryotic	K07812
 DMSP to DMS	dddL/Q	prokaryotic	K16953
 DMS to CH4	mtsAB	prokaryotic	K16954
-DMS to DMSO	ddhABC	prokaryotic	K16964
+DMS to DMSO	ddhA	prokaryotic	K16964
 DMS to MeSH	dmoA	prokaryotic	K16967
 MeSH to S	mtoX	prokaryotic	K17285
 DMSP to MMPA	dmdA	prokaryotic	K17486
